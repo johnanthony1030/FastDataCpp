@@ -1,0 +1,9 @@
+build/
+*.pyd
+*.dll
+*.exe
+*.obj
+*.pdb
+__pycache__/
+.vs/
+.vscode/
